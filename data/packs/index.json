@@ -85,7 +85,7 @@
    "category": "Nature & Wildlife",
    "description": "Local indigenous trees that Melbourne councils recommend for home gardens.",
    "region": "Greater Melbourne, Australia",
-   "count": 16,
+   "count": 17,
    "file": "deck-mel-garden-trees.json"
   },
   {
@@ -107,7 +107,7 @@
    "category": "Nature & Wildlife",
    "description": "Local indigenous groundcovers, grasses, lilies and climbers that Melbourne councils recommend for home gardens.",
    "region": "Greater Melbourne, Australia",
-   "count": 33,
+   "count": 35,
    "file": "deck-mel-garden-groundcovers.json"
   },
   {

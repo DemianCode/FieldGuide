@@ -6,7 +6,7 @@
  "color": "#15803d",
  "description": "Local indigenous trees that Melbourne councils recommend for home gardens.",
  "region": "Greater Melbourne, Australia",
- "attribution": "Plant picks: Melbourne council indigenous planting guides (see tools/build_garden.py). Photos: iNaturalist contributors (CC0, CC BY, CC BY-SA). Text: Wikipedia contributors (CC BY-SA 4.0).",
+ "attribution": "Plant picks: Melbourne council indigenous planting guides (see tools/build_garden.py). Photos: iNaturalist and Flickr contributors (CC0, CC BY, CC BY-SA). Text: Wikipedia contributors (CC BY-SA 4.0).",
  "cards": [
   {
    "id": "mel-garden-209475",
@@ -151,6 +151,21 @@
    "imageCredit": "(c) John Tann, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
    "imageSource": "https://www.inaturalist.org/photos/1353864"
+  },
+  {
+   "id": "mel-garden-eucalyptus-pauciflora",
+   "name": "Snow Gum",
+   "subtitle": "Eucalyptus pauciflora",
+   "badge": "Eucalypt",
+   "family": "myrtle family",
+   "description": "Eucalyptus pauciflora, commonly known as snow gum, cabbage gum or white sally, is a tree or mallee native to eastern Australia. It has smooth bark, lance-shaped to elliptical leaves, flower buds in clusters of seven to fifteen, white flowers and cup-shaped, conical or hemispherical fruit. It is widespread and locally common in woodland on cold sites. Recommended for home gardens in 4 of 10 council planting guides: Nillumbik, Melton, Frankston and Casey-Cardinia.",
+   "keyFeatures": "A tree or mallee that grows from a lignotuber and in the wild can reach 20 to 30 m. Its smooth white, grey or yellow bark is shed in ribbons and sometimes carries insect scribbles.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_pauciflora",
+   "textCredit": "Text: adapted from Wikipedia, CC BY-SA 4.0",
+   "imageUrl": "https://live.staticflickr.com/1928/44528927825_bf6146e9a4_b.jpg",
+   "imageCredit": "(c) Doug Beckers, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.flickr.com/photos/dougbeckers/44528927825"
   },
   {
    "id": "mel-garden-639221",
