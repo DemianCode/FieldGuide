@@ -78,6 +78,39 @@
    "file": "deck-mel-grasses-ferns.json"
   },
   {
+   "id": "deck-mel-garden-trees",
+   "title": "Melbourne Garden Natives: Trees",
+   "icon": "🌳",
+   "color": "#15803d",
+   "category": "Nature & Wildlife",
+   "description": "Local indigenous trees that Melbourne councils recommend for home gardens.",
+   "region": "Greater Melbourne, Australia",
+   "count": 16,
+   "file": "deck-mel-garden-trees.json"
+  },
+  {
+   "id": "deck-mel-garden-shrubs",
+   "title": "Melbourne Garden Natives: Shrubs",
+   "icon": "🌿",
+   "color": "#4d7c0f",
+   "category": "Nature & Wildlife",
+   "description": "Local indigenous shrubs that Melbourne councils recommend for home gardens.",
+   "region": "Greater Melbourne, Australia",
+   "count": 34,
+   "file": "deck-mel-garden-shrubs.json"
+  },
+  {
+   "id": "deck-mel-garden-groundcovers",
+   "title": "Melbourne Garden Natives: Groundcovers & Grasses",
+   "icon": "🌼",
+   "color": "#ca8a04",
+   "category": "Nature & Wildlife",
+   "description": "Local indigenous groundcovers, grasses, lilies and climbers that Melbourne councils recommend for home gardens.",
+   "region": "Greater Melbourne, Australia",
+   "count": 33,
+   "file": "deck-mel-garden-groundcovers.json"
+  },
+  {
    "id": "deck-flags-national",
    "title": "Flags of the World",
    "icon": "🏳️",

@@ -7,6 +7,7 @@ PACKS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "
 ORDER = [
     "deck-mel-birds-native", "deck-mel-birds-introduced", "deck-mel-trees", "deck-mel-shrubs",
     "deck-mel-wildflowers", "deck-mel-weeds", "deck-mel-grasses-ferns",
+    "deck-mel-garden-trees", "deck-mel-garden-shrubs", "deck-mel-garden-groundcovers",
     "deck-flags-national", "deck-flags-historical", "deck-flags-australia", "deck-flags-us",
     "deck-flags-canada", "deck-flags-regions",
     "deck-mel-suburbs-inner-metro", "deck-mel-suburbs-inner-south-east", "deck-mel-suburbs-northern",
