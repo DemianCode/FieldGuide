@@ -1,0 +1,35 @@
+{
+ "_about": "Hand-made plant cards for garden picks that build_nature.py does not produce (too few iNaturalist records around Melbourne for its cut-off). build_garden.py uses a card from here only when the plant decks have none. Photos must be CC0, CC BY or CC BY-SA. Text is written for FieldGuide from the sources named in sourceUrl and textCredit.",
+ "cards": [
+  {
+   "id": "mel-plant-eucalyptus-pauciflora",
+   "name": "Snow Gum",
+   "subtitle": "Eucalyptus pauciflora",
+   "badge": "Native",
+   "family": "myrtle family",
+   "description": "Eucalyptus pauciflora, commonly known as snow gum, cabbage gum or white sally, is a tree or mallee native to eastern Australia. It has smooth bark, lance-shaped to elliptical leaves, flower buds in clusters of seven to fifteen, white flowers and cup-shaped, conical or hemispherical fruit. It is widespread and locally common in woodland on cold sites.",
+   "keyFeatures": "A tree or mallee that grows from a lignotuber and in the wild can reach 20 to 30 m. Its smooth white, grey or yellow bark is shed in ribbons and sometimes carries insect scribbles.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_pauciflora",
+   "textCredit": "Text: adapted from Wikipedia, CC BY-SA 4.0",
+   "imageUrl": "https://live.staticflickr.com/1928/44528927825_bf6146e9a4_b.jpg",
+   "imageCredit": "(c) Doug Beckers, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.flickr.com/photos/dougbeckers/44528927825"
+  },
+  {
+   "id": "mel-plant-poa-sieberiana",
+   "name": "Grey Tussock-grass",
+   "subtitle": "Poa sieberiana",
+   "badge": "Native",
+   "family": "grasses",
+   "description": "Poa sieberiana, commonly known as grey tussock-grass or snow grass, is a species of tussock grass that is endemic to Australia. It was formally described in 1827 by the German botanist Kurt Sprengel.",
+   "keyFeatures": "A tufted perennial grass with flowering stems up to about 80 cm tall. Its fine, grey-green leaves are often curled, and it flowers in open, pyramid-shaped heads, mostly from October to March.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Poa_sieberiana",
+   "textCredit": "Text: adapted from Wikipedia, CC BY-SA 4.0",
+   "imageUrl": "https://live.staticflickr.com/1871/30530244378_35d86cc843_b.jpg",
+   "imageCredit": "(c) DavidFrancis34, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.flickr.com/photos/40063143@N06/30530244378"
+  }
+ ]
+}

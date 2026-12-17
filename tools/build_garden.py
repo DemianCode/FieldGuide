@@ -7,6 +7,8 @@ What it does
   2. Finds each plant's card in the Melbourne plant decks that build_nature.py already
      made (same photo, credit, licence and Wikipedia text), matching on the scientific
      name, or on repo_name where iNaturalist uses a different name for the same plant.
+     A plant with no card there can have a hand-made one in
+     tools/data/mel-garden-extra-cards.json (used only when the plant decks have none).
   3. Gives the card the common name the guides use, a badge for its garden role
      (Tree, Large shrub, Groundcover, Grass...) and a line saying which guides list it.
   4. Writes three decks: trees, shrubs, and groundcovers / grasses / lilies / climbers.
@@ -24,6 +26,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PICKS = os.path.join(HERE, "data", "mel-garden-plants.csv")
+EXTRA_CARDS = os.path.join(HERE, "data", "mel-garden-extra-cards.json")
 
 # The plant decks to take cards from (made by build_nature.py).
 SOURCE_DECKS = [
@@ -61,12 +64,16 @@ DECKS = {
 
 
 def load_existing_cards(packs_dir):
-    """Scientific name -> card, from the plant decks build_nature.py wrote."""
+    """Scientific name -> card, from the plant decks build_nature.py wrote, plus hand-made extras."""
     cards = {}
     for deck_id in SOURCE_DECKS:
         with open(os.path.join(packs_dir, deck_id + ".json"), encoding="utf-8") as f:
             for card in json.load(f)["cards"]:
                 cards[card["subtitle"]] = card
+    # Hand-made cards fill gaps only; a card from the plant decks always wins.
+    with open(EXTRA_CARDS, encoding="utf-8") as f:
+        for card in json.load(f)["cards"]:
+            cards.setdefault(card["subtitle"], card)
     return cards
 
 
@@ -101,7 +108,7 @@ def build(packs_dir):
             "id": deck_id, "title": title, "category": "Nature & Wildlife", "icon": icon, "color": color,
             "description": desc, "region": "Greater Melbourne, Australia",
             "attribution": "Plant picks: Melbourne council indigenous planting guides (see tools/build_garden.py). "
-                           "Photos: iNaturalist contributors (CC0, CC BY, CC BY-SA). "
+                           "Photos: iNaturalist and Flickr contributors (CC0, CC BY, CC BY-SA). "
                            "Text: Wikipedia contributors (CC BY-SA 4.0).",
             "cards": decks[key],
         }

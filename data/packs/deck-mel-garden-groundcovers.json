@@ -6,7 +6,7 @@
  "color": "#ca8a04",
  "description": "Local indigenous groundcovers, grasses, lilies and climbers that Melbourne councils recommend for home gardens.",
  "region": "Greater Melbourne, Australia",
- "attribution": "Plant picks: Melbourne council indigenous planting guides (see tools/build_garden.py). Photos: iNaturalist contributors (CC0, CC BY, CC BY-SA). Text: Wikipedia contributors (CC BY-SA 4.0).",
+ "attribution": "Plant picks: Melbourne council indigenous planting guides (see tools/build_garden.py). Photos: iNaturalist and Flickr contributors (CC0, CC BY, CC BY-SA). Text: Wikipedia contributors (CC BY-SA 4.0).",
  "cards": [
   {
    "id": "mel-garden-143356",
@@ -135,6 +135,22 @@
    "imageCredit": "(c) Andrew Thornhill, some rights reserved (CC BY), uploaded by Andrew Thornhill",
    "imageLicense": "CC BY",
    "imageSource": "https://www.inaturalist.org/photos/56023401"
+  },
+  {
+   "id": "mel-garden-916652",
+   "name": "Tufted Bluebell",
+   "subtitle": "Wahlenbergia communis",
+   "badge": "Groundcover",
+   "family": "bellflower family",
+   "description": "Wahlenbergia capillaris, commonly known as tufted bluebell, is a plant in the family Campanulaceae and is native to Australia and New Guinea. It is an erect perennial herb with a few to many stems and grows to a height of 50 cm (20 in). The leaves are mostly linear with a few scattered teeth on the sides and the flowers are blue, bell-shaped with five lobes and arranged in cymes. Recommended for home gardens in 3 of 10 council planting guides: Merri-bek, Darebin and Melton.",
+   "keyFeatures": "Wahlenbergia capillaris is a perennial herb with a thickened taproot and a few to many thin, erect, branched stems that grows to a height of about 50 cm (20 in). The leaves are sometimes arranged up to stems and sometimes only near the base of the plant.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Wahlenbergia_capillaris",
+   "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
+   "obs": 111,
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/96447161/large.jpeg",
+   "imageCredit": "(c) Max Campbell, some rights reserved (CC BY), uploaded by Max Campbell",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/96447161"
   },
   {
    "id": "mel-garden-210124",
@@ -375,6 +391,21 @@
    "imageCredit": "(c) Ben Fisher, some rights reserved (CC BY), uploaded by Ben Fisher",
    "imageLicense": "CC BY",
    "imageSource": "https://www.inaturalist.org/photos/174525369"
+  },
+  {
+   "id": "mel-garden-poa-sieberiana",
+   "name": "Grey Tussock-grass",
+   "subtitle": "Poa sieberiana",
+   "badge": "Grass",
+   "family": "grasses",
+   "description": "Poa sieberiana, commonly known as grey tussock-grass or snow grass, is a species of tussock grass that is endemic to Australia. It was formally described in 1827 by the German botanist Kurt Sprengel. Recommended for home gardens in 4 of 10 council planting guides: Darebin, Nillumbik, Casey-Cardinia and Monash.",
+   "keyFeatures": "A tufted perennial grass with flowering stems up to about 80 cm tall. Its fine, grey-green leaves are often curled, and it flowers in open, pyramid-shaped heads, mostly from October to March.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Poa_sieberiana",
+   "textCredit": "Text: adapted from Wikipedia, CC BY-SA 4.0",
+   "imageUrl": "https://live.staticflickr.com/1871/30530244378_35d86cc843_b.jpg",
+   "imageCredit": "(c) DavidFrancis34, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.flickr.com/photos/40063143@N06/30530244378"
   },
   {
    "id": "mel-garden-559367",
