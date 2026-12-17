@@ -208,6 +208,17 @@
    "region": "Greater Melbourne, Australia",
    "count": 148,
    "file": "deck-mel-suburbs-southern.json"
+  },
+  {
+   "id": "deck-aircraft-silhouettes",
+   "title": "Aircraft Silhouettes",
+   "icon": "🛫",
+   "color": "#334155",
+   "category": "Aircraft",
+   "description": "Learn to tell aircraft apart by shape alone: airliners and regional aircraft over Melbourne, light aircraft, RAAF types and a few classics. Each card shows the aircraft from above and from the side, drawn to scale.",
+   "region": "Australian skies",
+   "count": 34,
+   "file": "deck-aircraft-silhouettes.json"
   }
  ]
 }

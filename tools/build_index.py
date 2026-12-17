@@ -11,6 +11,7 @@ ORDER = [
     "deck-flags-canada", "deck-flags-regions",
     "deck-mel-suburbs-inner-metro", "deck-mel-suburbs-inner-south-east", "deck-mel-suburbs-northern",
     "deck-mel-suburbs-western", "deck-mel-suburbs-eastern", "deck-mel-suburbs-southern",
+    "deck-aircraft-silhouettes",
 ]
 
 
