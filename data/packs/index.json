@@ -142,6 +142,72 @@
    "region": "",
    "count": 954,
    "file": "deck-flags-regions.json"
+  },
+  {
+   "id": "deck-mel-suburbs-inner-metro",
+   "title": "Melbourne Suburbs: Inner Metro",
+   "icon": "🏙️",
+   "color": "#e11d48",
+   "category": "Places",
+   "description": "The CBD and the inner suburbs of the Cities of Melbourne, Port Phillip and Yarra.",
+   "region": "Greater Melbourne, Australia",
+   "count": 32,
+   "file": "deck-mel-suburbs-inner-metro.json"
+  },
+  {
+   "id": "deck-mel-suburbs-inner-south-east",
+   "title": "Melbourne Suburbs: Inner South East",
+   "icon": "🌳",
+   "color": "#ea580c",
+   "category": "Places",
+   "description": "Leafy middle-ring suburbs of Bayside, Boroondara, Glen Eira and Stonnington.",
+   "region": "Greater Melbourne, Australia",
+   "count": 40,
+   "file": "deck-mel-suburbs-inner-south-east.json"
+  },
+  {
+   "id": "deck-mel-suburbs-northern",
+   "title": "Melbourne Suburbs: Northern",
+   "icon": "🧭",
+   "color": "#2563eb",
+   "category": "Places",
+   "description": "From Brunswick and Preston out to Craigieburn, Whittlesea and the Nillumbik bush.",
+   "region": "Greater Melbourne, Australia",
+   "count": 92,
+   "file": "deck-mel-suburbs-northern.json"
+  },
+  {
+   "id": "deck-mel-suburbs-western",
+   "title": "Melbourne Suburbs: Western",
+   "icon": "🌉",
+   "color": "#059669",
+   "category": "Places",
+   "description": "From Footscray and Essendon out to Melton, Sunbury's west and Werribee.",
+   "region": "Greater Melbourne, Australia",
+   "count": 99,
+   "file": "deck-mel-suburbs-western.json"
+  },
+  {
+   "id": "deck-mel-suburbs-eastern",
+   "title": "Melbourne Suburbs: Eastern",
+   "icon": "⛰️",
+   "color": "#7c3aed",
+   "category": "Places",
+   "description": "Box Hill, Ringwood and Knox out to the Dandenong Ranges and the Yarra Valley.",
+   "region": "Greater Melbourne, Australia",
+   "count": 123,
+   "file": "deck-mel-suburbs-eastern.json"
+  },
+  {
+   "id": "deck-mel-suburbs-southern",
+   "title": "Melbourne Suburbs: Southern",
+   "icon": "🏖️",
+   "color": "#ca8a04",
+   "category": "Places",
+   "description": "Dandenong, Frankston and Casey down to Cardinia and the Mornington Peninsula.",
+   "region": "Greater Melbourne, Australia",
+   "count": 148,
+   "file": "deck-mel-suburbs-southern.json"
   }
  ]
 }

@@ -9,6 +9,8 @@ ORDER = [
     "deck-mel-wildflowers", "deck-mel-weeds", "deck-mel-grasses-ferns",
     "deck-flags-national", "deck-flags-historical", "deck-flags-australia", "deck-flags-us",
     "deck-flags-canada", "deck-flags-regions",
+    "deck-mel-suburbs-inner-metro", "deck-mel-suburbs-inner-south-east", "deck-mel-suburbs-northern",
+    "deck-mel-suburbs-western", "deck-mel-suburbs-eastern", "deck-mel-suburbs-southern",
 ]
 
 
