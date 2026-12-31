@@ -51,10 +51,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_pycnantha",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1710,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111113985/large.jpeg",
-   "imageCredit": "(c) Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/111113985"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47322816/large.jpeg",
+   "imageCredit": "(c) Cobi Calyx, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/47322816"
   },
   {
    "id": "mel-garden-53343",
@@ -67,10 +67,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_dealbata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1741,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48951270/large.jpg",
-   "imageCredit": "(c) anonymous, some rights reserved (CC BY-SA)",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/48951270"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/555029929/large.jpg",
+   "imageCredit": "(c) John Tann, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/555029929"
   },
   {
    "id": "mel-garden-75250",
@@ -243,10 +243,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_viminalis",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 493,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/235922842/large.jpg",
-   "imageCredit": "(c) Geekstreet, some rights reserved (CC BY-SA)",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/235922842"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205783480/large.jpeg",
+   "imageCredit": "(c) ronavery, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/205783480"
   },
   {
    "id": "mel-garden-323789",
@@ -259,10 +259,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_ovata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 203,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74932264/large.jpeg",
-   "imageCredit": "(c) Chris Clarke, some rights reserved (CC BY), uploaded by Chris Clarke",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74932263/large.jpeg",
+   "imageCredit": "(c) Chris Clarke, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/74932264"
+   "imageSource": "https://www.inaturalist.org/photos/74932263"
   }
  ]
 }

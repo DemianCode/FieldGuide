@@ -69,7 +69,7 @@ def taxon_details(ids):
 
 
 def load_photo_overrides():
-    """Hand-picked photos, for taxa whose first iNaturalist photo shows eggs, chicks or no clear bird."""
+    """Hand-picked photos, for taxa whose first iNaturalist photo shows eggs, seeds or no clear view."""
     with open(os.path.join(HERE, "data", "photo-overrides.csv"), encoding="utf-8", newline="") as f:
         return {int(r["taxon_id"]): r for r in csv.DictReader(f)}
 
