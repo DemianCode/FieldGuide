@@ -10,6 +10,7 @@ A sleek, mobile-first Progressive Web App (PWA) for Android and desktop designed
 ## Deck Library (regional species and flags)
 Home menu (or the download icon beside **Decks**) → **Deck library** lists large ready-made decks that are fetched on demand, so the app itself stays small. Each is added to your device and works offline once its photos are saved.
 
+- **Everyday** (216 cards in 8 decks): short decks with hand-written clues, for things you meet day to day around Melbourne. Birds, plants, insects & minibeasts, clouds, surf / rips / beach flags, dangerous wildlife, poisonous plants & fungi, and warning signs. The words live in `tools/data/everyday/*.csv`, so a card can be fixed by editing one line. First aid and beach advice follows Better Health Channel, the Australian Venom Research Unit, healthdirect, the Poisons Information Centre and Surf Life Saving. It is a study aid, not a substitute for 000, 13 11 26 or swimming between the flags.
 - **Greater Melbourne, Australia**: native and introduced birds (218), trees, shrubs & climbers, native wildflowers, introduced weeds & garden escapes, and grasses/ferns (1,316 cards in all). Only species with regular recent sightings within about 45 km of the CBD are included.
 - **Melbourne garden natives** (83 cards in 3 decks: trees, shrubs, and groundcovers / grasses / lilies / climbers): plants indigenous to Melbourne that local councils recommend for home gardens. A plant is in if at least 3 of 10 council planting guides (Merri-bek, Darebin, Whittlesea, Nillumbik, Melton, Frankston, Casey-Cardinia, Monash, Knox, Whitehorse) list it. Cards reuse the photos and text of the Melbourne plant decks, use the common names the guides use, carry a badge for the plant's garden role (Tree, Large shrub, Groundcover, Grass, Climber...) and say which guides list it. The picks are in `tools/data/mel-garden-plants.csv`.
 - **Melbourne suburbs** (534 cards in 6 decks, one per metropolitan region): every suburb and locality in Melbourne's 31 metropolitan councils. Each card's picture is a locator map with the suburb in red on the whole metro area plus an "Up close" inset naming its neighbours, so Quiz mode asks you to name a suburb from where it sits. The maps are SVG files in `data/packs/maps/mel-suburbs/` that ship with the app instead of being hot-linked.
@@ -29,6 +30,7 @@ python3 tools/build_flags.py    # Wikidata (flags) + Wikimedia Commons (licences
 python3 tools/build_garden.py   # Melbourne garden natives, from tools/data/mel-garden-plants.csv and the plant decks above (no network)
 python3 tools/build_suburbs.py  # tools/data/mel-suburbs.csv + PSMA locality shapes (needs: pip install shapely)
 python3 tools/build_silhouettes.py  # draws the aircraft silhouettes from the dimensions in the script (needs: pip install shapely)
+python3 tools/build_everyday.py  # everyday decks, from tools/data/everyday/*.csv, tools/everyday_drawings.py and the Melbourne decks
 python3 tools/build_index.py    # writes data/packs/index.json
 ```
 

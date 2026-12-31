@@ -1,6 +1,94 @@
 {
  "packs": [
   {
+   "id": "deck-everyday-birds",
+   "title": "Everyday Birds",
+   "icon": "🐦",
+   "color": "#0284c7",
+   "category": "Everyday",
+   "description": "The birds you are most likely to meet in Melbourne's streets, gardens, parks and beaches, with the clue that settles each one.",
+   "region": "Melbourne and south-east Australia",
+   "count": 39,
+   "file": "deck-everyday-birds.json"
+  },
+  {
+   "id": "deck-everyday-plants",
+   "title": "Everyday Plants",
+   "icon": "🌿",
+   "color": "#16a34a",
+   "category": "Everyday",
+   "description": "Common street trees, park trees, garden natives and lawn weeds, and how to tell them apart.",
+   "region": "Melbourne and south-east Australia",
+   "count": 37,
+   "file": "deck-everyday-plants.json"
+  },
+  {
+   "id": "deck-everyday-insects",
+   "title": "Everyday Insects & Minibeasts",
+   "icon": "🐞",
+   "color": "#ca8a04",
+   "category": "Everyday",
+   "description": "Bees, beetles, butterflies, spiders and other small animals found around the house and garden.",
+   "region": "Melbourne and south-east Australia",
+   "count": 35,
+   "file": "deck-everyday-insects.json"
+  },
+  {
+   "id": "deck-everyday-clouds",
+   "title": "Clouds & What They Mean",
+   "icon": "☁️",
+   "color": "#64748b",
+   "category": "Everyday",
+   "description": "The main cloud types and some special ones, with what each says about the weather to come.",
+   "region": "",
+   "count": 21,
+   "file": "deck-everyday-clouds.json"
+  },
+  {
+   "id": "deck-everyday-surf",
+   "title": "Surf, Rips & Beach Flags",
+   "icon": "🌊",
+   "color": "#0891b2",
+   "category": "Safety",
+   "description": "Types of waves, how to spot a rip, and what the flags mean. Drawings, simplified. Learning these does not replace swimming between the red and yellow flags.",
+   "region": "Australian beaches",
+   "count": 21,
+   "file": "deck-everyday-surf.json"
+  },
+  {
+   "id": "deck-everyday-wildlife",
+   "title": "Dangerous Wildlife",
+   "icon": "🐍",
+   "color": "#dc2626",
+   "category": "Safety",
+   "description": "Snakes, spiders, insects and sea life that bite or sting, a few lookalikes, and first aid. In an emergency call 000. Poisons Information Centre: 13 11 26.",
+   "region": "Australia, mostly the south-east",
+   "count": 24,
+   "file": "deck-everyday-wildlife.json"
+  },
+  {
+   "id": "deck-everyday-poison",
+   "title": "Poisonous Plants & Fungi",
+   "icon": "☠️",
+   "color": "#7c3aed",
+   "category": "Safety",
+   "description": "Garden plants, weeds and mushrooms that can harm people. Never use a flashcard to decide if something is safe to eat. Poisons Information Centre: 13 11 26.",
+   "region": "Melbourne and south-east Australia",
+   "count": 18,
+   "file": "deck-everyday-poison.json"
+  },
+  {
+   "id": "deck-everyday-signs",
+   "title": "Warning Signs & Symbols",
+   "icon": "⚠️",
+   "color": "#ea580c",
+   "category": "Safety",
+   "description": "Fire danger ratings, emergency warning levels, chemical label symbols and safety signs.",
+   "region": "Australia",
+   "count": 21,
+   "file": "deck-everyday-signs.json"
+  },
+  {
    "id": "deck-mel-birds-native",
    "title": "Melbourne Birds: Native",
    "icon": "🦜",

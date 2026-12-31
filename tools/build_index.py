@@ -5,6 +5,8 @@ import os
 
 PACKS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "packs")
 ORDER = [
+    "deck-everyday-birds", "deck-everyday-plants", "deck-everyday-insects", "deck-everyday-clouds",
+    "deck-everyday-surf", "deck-everyday-wildlife", "deck-everyday-poison", "deck-everyday-signs",
     "deck-mel-birds-native", "deck-mel-birds-introduced", "deck-mel-trees", "deck-mel-shrubs",
     "deck-mel-wildflowers", "deck-mel-weeds", "deck-mel-grasses-ferns",
     "deck-mel-garden-trees", "deck-mel-garden-shrubs", "deck-mel-garden-groundcovers",
