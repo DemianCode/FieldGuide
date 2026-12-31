@@ -1,0 +1,56 @@
+name: Next release version
+description: >
+  Works out the version name, tag and versionCode for a release-kit run (see next-version.sh).
+  Kept as an action so the script travels with the reusable workflow instead of being copied
+  into every app repo.
+inputs:
+  build_type:
+    description: release, dev or debug
+    required: true
+  version:
+    description: Requested version (X.Y.Z), or blank to step the latest release tag
+    required: false
+    default: ""
+  bump:
+    description: patch, minor or major; which part of the latest release a blank version steps
+    required: false
+    default: patch
+  version_code_scheme:
+    description: semver (v1.2.3 -> 10203) or run_number
+    required: false
+    default: semver
+  version_code_offset:
+    description: Added to the run number when version_code_scheme is run_number
+    required: false
+    default: "0"
+  working_directory:
+    description: Gradle root of the app (where gradle.properties lives)
+    required: false
+    default: "."
+outputs:
+  name:
+    description: Version name, e.g. 0.1.4, 0.1.3-dev.42 or 0.1.4-debug.42
+    value: ${{ steps.next.outputs.name }}
+  tag:
+    description: Git tag, e.g. v0.1.4 or dev-42
+    value: ${{ steps.next.outputs.tag }}
+  code:
+    description: versionCode
+    value: ${{ steps.next.outputs.code }}
+  prerelease:
+    description: true for dev and debug builds
+    value: ${{ steps.next.outputs.prerelease }}
+runs:
+  using: composite
+  steps:
+    - id: next
+      shell: bash
+      working-directory: ${{ inputs.working_directory }}
+      env:
+        BUILD_TYPE: ${{ inputs.build_type }}
+        REQUESTED_VERSION: ${{ inputs.version }}
+        BUMP: ${{ inputs.bump }}
+        VERSION_CODE_SCHEME: ${{ inputs.version_code_scheme }}
+        VERSION_CODE_OFFSET: ${{ inputs.version_code_offset }}
+        SCRIPT: ${{ github.action_path }}/next-version.sh
+      run: bash "$SCRIPT" "$BUILD_TYPE" "$REQUESTED_VERSION" "$BUMP" | tee -a "$GITHUB_OUTPUT"

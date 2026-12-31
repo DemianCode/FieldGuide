@@ -51,7 +51,7 @@ androidComponents {
 }
 
 // Release signing comes from the environment so no key material is ever committed.
-// CI populates these from repository secrets (see .github/workflows/build-apk.yml).
+// CI populates these from repository secrets (see .github/workflows/android-release.yml).
 // Treat the keystore as permanent: Android only installs an update over an existing app when
 // the signing key is identical, so a lost or regenerated key means uninstalling (and losing
 // any local data) before the next update can land.
@@ -60,9 +60,12 @@ val keystorePath: String? = System.getenv("ANDROID_KEYSTORE_FILE")?.takeIf { it.
 // Every published build must be a *distinct, increasing* version, for two independent reasons:
 // an update checker decides "an update is available" by comparing version strings, and Android
 // only installs over an existing app when versionCode goes up. A hardcoded versionCode = 1
-// makes both impossible, so CI passes its run number in here. Local builds leave the env var
+// makes both impossible, so CI passes in the version it computed (ANDROID_VERSION_NAME, see
+// .github/actions/next-version) and the versionCode that goes with it (ANDROID_BUILD_NUMBER,
+// v1.2.3 -> 10203). Local builds leave both
 // unset and get 1 / "<base>-dev", which never collides with a published build.
 val baseVersionName: String = (findProperty("appVersionName") as String?) ?: "0.1.0"
+val ciVersionName: String? = System.getenv("ANDROID_VERSION_NAME")?.takeIf { it.isNotBlank() }
 val buildNumber: Int? = System.getenv("ANDROID_BUILD_NUMBER")?.toIntOrNull()?.takeIf { it > 0 }
 
 android {
@@ -74,7 +77,7 @@ android {
         minSdk = 29
         targetSdk = 36
         versionCode = buildNumber ?: 1
-        versionName = if (buildNumber != null) "$baseVersionName.$buildNumber" else "$baseVersionName-dev"
+        versionName = ciVersionName ?: "$baseVersionName-dev"
     }
 
     signingConfigs {

@@ -1,0 +1,385 @@
+name: Android release (reusable)
+
+# FieldGuide's own copy of the release kit in android-app-template. FieldGuide is public and the
+# template is private, and GitHub only lets a public repo call workflows in public repos, so this
+# can't be called from the template like the other apps do. To update, copy the template's file
+# again and keep two edits: this note, and the local path of the next-version action.
+
+# The release kit: one shared build-sign-publish pipeline that every Android app repo calls,
+# so a fix made here reaches all of them instead of being re-done per repo.
+#
+# Call it from an app repo (see docs/release-kit.md for the full snippet):
+#
+#   jobs:
+#     release:
+#       uses: DemianCode/android-app-template/.github/workflows/android-release.yml@main
+#       permissions:
+#         contents: write
+#       with:
+#         build_type: ${{ inputs.build_type }}
+#         version: ${{ inputs.version }}
+#       secrets: inherit
+#
+# What it does, in order:
+#   1. Picks the version name, tag and versionCode (the next-version action).
+#   2. Runs the app's own checks, if test_tasks is set.
+#   3. Builds the APK (and the AAB if asked), signed with the four ANDROID_* secrets.
+#      Signing is injected on the Gradle command line, so it works even if the app's
+#      build.gradle has no signingConfig of its own.
+#   4. Refuses to publish anything unsigned, and warns when versionCode didn't come out as
+#      expected (the "update won't install" bug).
+#   5. Publishes the APK to a fresh GitHub release for that tag (one release per run, never a
+#      re-used "latest" release; README.md explains why), then prunes old dev builds if asked.
+#
+# This file lives in a private repo. Other repos can call it only once
+# Settings > Actions > General > Access on android-app-template is set to
+# "Accessible from repositories owned by the user", and each repo's Actions permissions allow
+# the public actions used below. docs/release-kit.md has the details.
+
+on:
+  workflow_call:
+    inputs:
+      build_type:
+        description: "release (a stable version), dev (a signed prerelease) or debug (a debug-key prerelease)"
+        type: string
+        default: release
+      version:
+        description: "X.Y.Z to release, or blank to step the latest release tag"
+        type: string
+        default: ""
+      bump:
+        description: "What a blank version steps: patch (0.1.3 -> 0.1.4), minor (-> 0.2.0) or major (-> 1.0.0)"
+        type: string
+        default: patch
+      dry_run:
+        description: "Build, sign and check, then save the APK as a run artifact instead of publishing anything"
+        type: boolean
+        default: false
+      module:
+        description: "Gradle module that produces the app"
+        type: string
+        default: app
+      working_directory:
+        description: "Folder holding gradlew, for repos where the Android project is not at the root (e.g. android)"
+        type: string
+        default: "."
+      flavor:
+        description: "Product flavor to build and publish, e.g. github (builds assembleGithubRelease). Blank = no flavors."
+        type: string
+        default: ""
+      gradle_version:
+        description: "For repos with no Gradle wrapper: the Gradle version to install, e.g. 8.11.1. Blank = use ./gradlew."
+        type: string
+        default: ""
+      test_tasks:
+        description: "Gradle tasks to run before the release build, e.g. 'lint testDebugUnitTest'. Blank = none."
+        type: string
+        default: ""
+      build_aab:
+        description: "Also build an .aab (for the Play Store). It is uploaded as a run artifact, not attached to the release."
+        type: boolean
+        default: false
+      version_code_scheme:
+        description: "semver (v1.2.3 -> versionCode 10203) or run_number (the caller's run number + version_code_offset)"
+        type: string
+        default: semver
+      version_code_offset:
+        description: "With run_number only: added to the run number. Set it above the last versionCode you shipped."
+        type: number
+        default: 0
+      keep_dev_releases:
+        description: "After a dev build, delete all but this many dev prereleases (and their tags). 0 keeps them all."
+        type: number
+        default: 0
+      java_version:
+        type: string
+        default: "17"
+      android_platform:
+        type: string
+        default: "android-36"
+      android_build_tools:
+        type: string
+        default: "36.0.0"
+      gradle_args:
+        description: "Extra arguments for the Gradle build"
+        type: string
+        default: ""
+      node_version:
+        description: "Set up this Node.js version first (for Capacitor or other web-wrapper apps). Blank = no Node."
+        type: string
+        default: ""
+      prepare_command:
+        description: "Shell command run at the repo root before Gradle, e.g. 'npm ci && npm run build && npx cap sync android'"
+        type: string
+        default: ""
+    secrets:
+      ANDROID_KEYSTORE_BASE64:
+        required: false
+      ANDROID_KEYSTORE_PASSWORD:
+        required: false
+      ANDROID_KEY_ALIAS:
+        required: false
+      ANDROID_KEY_PASSWORD:
+        required: false
+    outputs:
+      version:
+        description: "Version name that was built, e.g. 0.1.4"
+        value: ${{ jobs.release.outputs.version }}
+      tag:
+        description: "Tag that was published, e.g. v0.1.4"
+        value: ${{ jobs.release.outputs.tag }}
+      version_code:
+        description: "versionCode that was built"
+        value: ${{ jobs.release.outputs.version_code }}
+      release_url:
+        description: "Link to the GitHub release (blank on a dry run)"
+        value: ${{ jobs.release.outputs.release_url }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    # Two runs at once could both pick the same next version, so they queue. Callers should not
+    # use this same group name for their own concurrency, or the two would wait on each other.
+    concurrency:
+      group: android-release-kit-${{ github.repository }}
+      cancel-in-progress: false
+    outputs:
+      version: ${{ steps.version.outputs.name }}
+      tag: ${{ steps.version.outputs.tag }}
+      version_code: ${{ steps.version.outputs.code }}
+      release_url: ${{ steps.publish.outputs.url }}
+    defaults:
+      run:
+        shell: bash
+        working-directory: ${{ inputs.working_directory }}
+    env:
+      BUILD_TYPE: ${{ inputs.build_type }}
+      # dev builds are release builds published as prereleases, so they share its output folder.
+      VARIANT: ${{ inputs.build_type == 'debug' && 'debug' || 'release' }}
+      FLAVOR: ${{ inputs.flavor }}
+      MODULE: ${{ inputs.module }}
+      # ./gradlew, or a plain `gradle` installed by setup-gradle for repos without a wrapper.
+      GRADLE: ${{ inputs.gradle_version != '' && 'gradle' || './gradlew' }}
+      ANDROID_PLATFORM: ${{ inputs.android_platform }}
+      ANDROID_BUILD_TOOLS: ${{ inputs.android_build_tools }}
+    steps:
+      - name: Check inputs
+        working-directory: .
+        run: |
+          case "$BUILD_TYPE" in
+            release|dev|debug) ;;
+            *) echo "::error::build_type must be release, dev or debug, not '$BUILD_TYPE'"; exit 1 ;;
+          esac
+
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      # Before the build, so a bad or already-used version fails in seconds, not minutes.
+      - name: Compute build version
+        id: version
+        uses: ./.github/actions/next-version
+        with:
+          build_type: ${{ inputs.build_type }}
+          version: ${{ inputs.version }}
+          bump: ${{ inputs.bump }}
+          version_code_scheme: ${{ inputs.version_code_scheme }}
+          version_code_offset: ${{ inputs.version_code_offset }}
+          working_directory: ${{ inputs.working_directory }}
+
+      - name: Set up JDK
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: ${{ inputs.java_version }}
+
+      # packages: '' because the action's default includes the long-removed `tools` package,
+      # which fails before anything compiles. The next step installs what the build needs.
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: ''
+
+      - name: Install SDK packages
+        run: |
+          sdkmanager "platform-tools" "platforms;${ANDROID_PLATFORM}" "build-tools;${ANDROID_BUILD_TOOLS}"
+          yes | sdkmanager --licenses > /dev/null || true
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: ${{ inputs.gradle_version }}
+
+      - name: Set up Node.js
+        if: inputs.node_version != ''
+        uses: actions/setup-node@v5
+        with:
+          node-version: ${{ inputs.node_version }}
+
+      - name: Prepare
+        if: inputs.prepare_command != ''
+        working-directory: .
+        env:
+          PREPARE_COMMAND: ${{ inputs.prepare_command }}
+        run: bash -euo pipefail -c "$PREPARE_COMMAND"
+
+      # Unsigned and before the keystore exists, so the app's own tests never see the key.
+      - name: Run checks
+        if: inputs.test_tasks != ''
+        env:
+          TEST_TASKS: ${{ inputs.test_tasks }}
+          GRADLE_ARGS: ${{ inputs.gradle_args }}
+        run: |
+          read -ra tasks <<< "$TEST_TASKS"
+          read -ra extra <<< "$GRADLE_ARGS"
+          [ "$GRADLE" = gradle ] || chmod +x ./gradlew
+          "$GRADLE" "${tasks[@]}" "${extra[@]}" --stacktrace
+
+      # A release must be signed with a key that never changes, or Android rejects every later
+      # update. No debug-key fallback on purpose: the runner's debug key is new on every run.
+      - name: Decode signing keystore
+        if: inputs.build_type != 'debug'
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          missing=()
+          [ -n "$KEYSTORE_BASE64" ] || missing+=(ANDROID_KEYSTORE_BASE64)
+          [ -n "$KEYSTORE_PASSWORD" ] || missing+=(ANDROID_KEYSTORE_PASSWORD)
+          [ -n "$KEY_ALIAS" ] || missing+=(ANDROID_KEY_ALIAS)
+          [ -n "$KEY_PASSWORD" ] || missing+=(ANDROID_KEY_PASSWORD)
+          if [ ${#missing[@]} -gt 0 ]; then
+            echo "::error::Missing secrets: ${missing[*]}. Run scripts/set-signing-secrets.sh from android-app-template for this repo, and make sure the calling workflow passes 'secrets: inherit'."
+            exit 1
+          fi
+          if ! printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks" 2>/dev/null; then
+            echo "::error::ANDROID_KEYSTORE_BASE64 is not valid base64. Set it again with scripts/set-signing-secrets.sh."
+            exit 1
+          fi
+          # Catches a wrong password or alias here, with a plain message, instead of as a
+          # Gradle stack trace ten minutes later.
+          if ! keytool -list -keystore "$RUNNER_TEMP/release.jks" -storepass:env KEYSTORE_PASSWORD \
+               -alias "$KEY_ALIAS" > /dev/null 2>&1; then
+            echo "::error::The keystore did not open with ANDROID_KEYSTORE_PASSWORD, or has no key named by ANDROID_KEY_ALIAS. Set the secrets again with scripts/set-signing-secrets.sh."
+            exit 1
+          fi
+
+      - name: Build ${{ inputs.build_type }}
+        env:
+          # The template's app/build.gradle.kts reads these (see docs/release-kit.md for the
+          # few lines an older app needs to do the same).
+          ANDROID_BUILD_NUMBER: ${{ steps.version.outputs.code }}
+          ANDROID_VERSION_NAME: ${{ steps.version.outputs.name }}
+          ANDROID_KEYSTORE_FILE: ${{ inputs.build_type != 'debug' && format('{0}/release.jks', runner.temp) || '' }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          BUILD_AAB: ${{ inputs.build_aab }}
+          GRADLE_ARGS: ${{ inputs.gradle_args }}
+        run: |
+          # e.g. assembleRelease, or assembleGithubRelease with flavor: github
+          task_suffix="${FLAVOR^}$([ "$VARIANT" = release ] && echo Release || echo Debug)"
+          tasks=(":$MODULE:assemble$task_suffix")
+          [ "$BUILD_AAB" = true ] && tasks+=(":$MODULE:bundle$task_suffix")
+          signing=()
+          if [ "$VARIANT" = release ]; then
+            # The same properties Android Studio's "Generate Signed APK" uses. AGP applies them
+            # to any app, whatever its build.gradle says about signing.
+            signing=(
+              "-Pandroid.injected.signing.store.file=$ANDROID_KEYSTORE_FILE"
+              "-Pandroid.injected.signing.store.password=$ANDROID_KEYSTORE_PASSWORD"
+              "-Pandroid.injected.signing.key.alias=$ANDROID_KEY_ALIAS"
+              "-Pandroid.injected.signing.key.password=$ANDROID_KEY_PASSWORD"
+            )
+          fi
+          read -ra extra <<< "$GRADLE_ARGS"
+          [ "$GRADLE" = gradle ] || chmod +x ./gradlew
+          "$GRADLE" "${tasks[@]}" "${signing[@]}" "${extra[@]}" --stacktrace
+
+      # Collects the APKs into one folder, and fails rather than publish one nothing can install.
+      - name: Check the APK is signed and versioned
+        env:
+          EXPECTED_CODE: ${{ steps.version.outputs.code }}
+          EXPECTED_NAME: ${{ steps.version.outputs.name }}
+        run: |
+          dist="$RUNNER_TEMP/dist"
+          mkdir -p "$dist"
+          tools="$ANDROID_HOME/build-tools/$ANDROID_BUILD_TOOLS"
+          out="$MODULE/build/outputs/apk${FLAVOR:+/$FLAVOR}"
+          mapfile -t apks < <(find "$out" -path "*/$VARIANT/*" -name '*.apk' | sort)
+          if [ ${#apks[@]} -eq 0 ]; then
+            echo "::error::No $VARIANT APK found under $out. Are 'module' and 'flavor' right?"
+            exit 1
+          fi
+          for apk in "${apks[@]}"; do
+            echo "Checking $apk"
+            case "$apk" in
+              *-unsigned.apk)
+                echo "::error::$apk is unsigned and cannot be installed on any device."
+                exit 1 ;;
+            esac
+            "$tools/apksigner" verify --print-certs "$apk"
+            badging=$("$tools/aapt2" dump badging "$apk" | head -n 1)
+            echo "$badging"
+            code=$(sed -n "s/.*versionCode='\([0-9]*\)'.*/\1/p" <<< "$badging")
+            name=$(sed -n "s/.*versionName='\([^']*\)'.*/\1/p" <<< "$badging")
+            if [ "$code" != "$EXPECTED_CODE" ] || [ "${name%-debug}" != "$EXPECTED_NAME" ]; then
+              echo "::warning::$(basename "$apk") has versionCode $code / versionName $name, expected $EXPECTED_CODE / $EXPECTED_NAME. The app's build.gradle is not reading ANDROID_BUILD_NUMBER and ANDROID_VERSION_NAME, so phones may not offer this as an update. See docs/release-kit.md in android-app-template."
+            fi
+            cp "$apk" "$dist/"
+          done
+
+      - name: Upload AAB
+        if: inputs.build_aab
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.module }}-${{ steps.version.outputs.name }}-aab
+          path: ${{ inputs.working_directory }}/${{ inputs.module }}/build/outputs/bundle/**/*.aab
+          if-no-files-found: error
+
+      - name: Upload APK (dry run)
+        if: inputs.dry_run
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.module }}-${{ steps.version.outputs.name }}-apk
+          path: ${{ runner.temp }}/dist/*.apk
+          if-no-files-found: error
+
+      # A fresh release per run: nothing is deleted or overwritten, so no asset id an update
+      # client has cached is ever invalidated. dev and debug builds are prereleases, which
+      # Obtainium skips unless you opt in.
+      - name: Publish to its own release
+        id: publish
+        if: ${{ !inputs.dry_run }}
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.tag }}
+          target_commitish: ${{ github.sha }}
+          name: ${{ steps.version.outputs.name }}
+          prerelease: ${{ steps.version.outputs.prerelease }}
+          make_latest: ${{ steps.version.outputs.prerelease != 'true' }}
+          fail_on_unmatched_files: true
+          files: ${{ runner.temp }}/dist/*.apk
+          body: |
+            ${{ inputs.build_type }} build of `${{ github.sha }}`.
+
+            Version `${{ steps.version.outputs.name }}` (versionCode ${{ steps.version.outputs.code }}).
+
+      # Only ever touches prereleases tagged dev-*, never a stable release.
+      - name: Prune old dev builds
+        if: ${{ !inputs.dry_run && inputs.build_type == 'dev' && inputs.keep_dev_releases > 0 }}
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KEEP: ${{ inputs.keep_dev_releases }}
+        run: |
+          mapfile -t doomed < <(gh release list --repo "$GITHUB_REPOSITORY" --limit 200 \
+              --json tagName,isPrerelease,createdAt \
+              --jq "[.[] | select(.isPrerelease and (.tagName | startswith(\"dev-\")))] | sort_by(.createdAt) | reverse | .[$KEEP:] | .[].tagName")
+          echo "Deleting ${#doomed[@]} old dev build(s), keeping $KEEP."
+          for tag in "${doomed[@]}"; do
+            gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes
+          done
