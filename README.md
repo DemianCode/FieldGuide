@@ -103,20 +103,33 @@ There are two ways to get FieldGuide on Android:
 - **Install the web app.** Open the GitHub Pages site in Chrome → **⋮ Menu → Add to Home screen / Install app**.
 - **Install the APK.** The repo also builds a native Android app: a thin WebView shell (`app/`) around the same web files, bundled into the APK at build time so it opens offline. Saved decks live in the app's own storage, separate from the browser's. Outside links (Wikipedia, photo credits) open in your browser, and Back closes sheets and leaves study sessions.
 
-The Android build and both workflows come from the `android-app-template` repo and follow its conventions; keep the workflow files identical to the template's copies.
+The Android build comes from the `android-app-template` repo. The template's release workflow is copied here rather than called, because GitHub doesn't let a public repo call workflows in a private one.
 
 | Path | Why |
 |---|---|
 | `.github/workflows/build-check.yml` | Compiles, runs the engine tests and assembles a debug APK on every push. Publishes nothing. |
 | `.github/workflows/build-apk.yml` | Manual (Actions → **Build APK** → Run workflow). Builds and publishes a GitHub release per run. |
+| `.github/workflows/android-release.yml` | The build, sign and publish steps that Build APK runs. Copied from the template. |
+| `.github/actions/next-version/` | Works out each release's version number. Copied from the template. |
 | `app/` | The WebView shell. Its `syncWebAssets` task copies `index.html`, `styles.css`, `manifest.json`, `js/`, `data/` and `icons/` into the APK. |
 | `engine/` | Pure-JVM logic with unit tests (`./gradlew :engine:test`, needs only JDK 17). |
 
+### Building
+Run **Build APK** from the Actions tab and pick a type:
+
+| Type | Result |
+|---|---|
+| `release` | A stable release, e.g. `v0.1.0`. Signed with your key. |
+| `dev` | A prerelease signed with your key, so it installs over the latest release. |
+| `debug` | A prerelease signed with a throwaway key, for one-off installs. Needs no secrets. |
+
+Tick **dry run** to build and check without publishing; the APK is saved on the run page.
+
 ### Installing with Obtainium
-Each **Build APK** run publishes its APK to its own release tagged `v<version>.<run number>` (e.g. `v0.1.0.17`). Add this repo's URL as a GitHub source in Obtainium. `release` builds are offered as updates; `debug` builds are published as prereleases, which Obtainium skips, because each is signed with a throwaway key and can't update over another build.
+Add this repo's URL as a GitHub source in Obtainium. `release` builds are offered as updates; `dev` and `debug` builds are prereleases, which Obtainium skips unless you opt in.
 
 ### Release signing
-`release` builds fail until these repository secrets exist; `debug` builds need none. Generate the keystore **once** and back it up: Android only installs an update when the signing key is identical, so losing it means uninstalling the app (and its saved decks) before the next update.
+`release` and `dev` builds fail until these repository secrets exist; `debug` builds need none. Generate the keystore **once** and back it up: Android only installs an update when the signing key is identical, so losing it means uninstalling the app (and its saved decks) before the next update.
 
 ```sh
 keytool -genkeypair -v -keystore release.jks -alias release -keyalg RSA -keysize 4096 -validity 10000
@@ -127,4 +140,4 @@ gh secret set ANDROID_KEY_PASSWORD        # the key password
 ```
 
 ### Versioning
-`appVersionName` in `gradle.properties` is the marketing version; CI appends its run number (`0.1.0` + run 17 → `0.1.0.17`, `versionCode` 17). Bump `appVersionName` by hand for a real version change.
+The first release is `appVersionName` from `gradle.properties` (`0.1.0`). After that, each release steps the latest tag by 0.0.1, or by the **bump** you pick, or uses the version you type. `versionCode` comes from the version (`v1.2.3` → `10203`), so keep minor and patch below 100.
