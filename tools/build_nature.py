@@ -11,6 +11,7 @@ Only photos licensed CC0, CC BY or CC BY-SA are used, so the decks are safe to p
 with attribution. Usage:  python3 tools/build_nature.py [--out data/packs]
 """
 import argparse
+import csv
 import json
 import os
 import re
@@ -20,6 +21,7 @@ import urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fgnet import get_json  # noqa: E402
 
+HERE = os.path.dirname(os.path.abspath(__file__))
 INAT = "https://api.inaturalist.org/v1"
 WIKI = "https://en.wikipedia.org/w/api.php"
 CBD = (-37.8136, 144.9631)
@@ -66,7 +68,24 @@ def taxon_details(ids):
     return out
 
 
+def load_photo_overrides():
+    """Hand-picked photos, for taxa whose first iNaturalist photo shows eggs, seeds or no clear view."""
+    with open(os.path.join(HERE, "data", "photo-overrides.csv"), encoding="utf-8", newline="") as f:
+        return {int(r["taxon_id"]): r for r in csv.DictReader(f)}
+
+
+PHOTO_OVERRIDES = load_photo_overrides()
+
+
 def pick_photo(taxon):
+    o = PHOTO_OVERRIDES.get(taxon["id"])
+    if o:
+        return {
+            "imageUrl": f"https://inaturalist-open-data.s3.amazonaws.com/photos/{o['photo'].replace('.', '/large.')}",
+            "imageCredit": o["credit"],
+            "imageLicense": o["licence"],
+            "imageSource": f"https://www.inaturalist.org/photos/{o['photo'].split('.')[0]}",
+        }
     for tp in taxon.get("taxon_photos", []):
         p = tp["photo"]
         if p.get("license_code") in OK_LICENSES and p.get("url"):

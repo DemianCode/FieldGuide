@@ -115,10 +115,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_dealbata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1741,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48951270/large.jpg",
-   "imageCredit": "(c) anonymous, some rights reserved (CC BY-SA)",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/48951270"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/555029929/large.jpg",
+   "imageCredit": "(c) John Tann, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/555029929"
   },
   {
    "id": "mel-plant-75250",
@@ -147,10 +147,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_pycnantha",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1710,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111113985/large.jpeg",
-   "imageCredit": "(c) Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/111113985"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47322816/large.jpeg",
+   "imageCredit": "(c) Cobi Calyx, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/47322816"
   },
   {
    "id": "mel-plant-537927",
@@ -339,10 +339,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Banksia_integrifolia",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 760,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60889598/large.jpg",
-   "imageCredit": "(c) 呂一起(Lyu yi-chi), some rights reserved (CC BY), uploaded by 呂一起(Lyu yi-chi)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/83548287/large.jpg",
+   "imageCredit": "(c) Thomas Mesaglio, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/60889598"
+   "imageSource": "https://www.inaturalist.org/photos/83548287"
   },
   {
    "id": "mel-plant-122711",
@@ -371,10 +371,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Hakea_decurrens",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 641,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/279987093/large.jpeg",
-   "imageCredit": "(c) Samuel Lee, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/421118732/large.jpeg",
+   "imageCredit": "(c) Bryce Watts-Parker, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/279987093"
+   "imageSource": "https://www.inaturalist.org/photos/421118732"
   },
   {
    "id": "mel-plant-76435",
@@ -403,10 +403,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Leptospermum_continentale",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 580,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/132538781/large.jpeg",
-   "imageCredit": "no rights reserved, uploaded by insiderelic",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/132538781"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345913748/large.jpeg",
+   "imageCredit": "(c) yatesy, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/345913748"
   },
   {
    "id": "mel-plant-569464",
@@ -419,10 +419,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Kunzea_leptospermoides",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 574,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/73956992/large.jpeg",
-   "imageCredit": "(c) Chris Lindorff, some rights reserved (CC BY), uploaded by Chris Lindorff",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/73956992"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169565568/large.jpg",
+   "imageCredit": "(c) James K. Douch, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/169565568"
   },
   {
    "id": "mel-plant-53856",
@@ -435,10 +435,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Ilex_aquifolium",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 554,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472219465/large.jpeg",
-   "imageCredit": "(c) Elspeth Swan, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/364968319/large.jpg",
+   "imageCredit": "(c) grampianshiker, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/472219465"
+   "imageSource": "https://www.inaturalist.org/photos/364968319"
   },
   {
    "id": "mel-plant-55345",
@@ -483,10 +483,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_obliqua",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 525,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476186428/large.jpg",
-   "imageCredit": "(c) ttsquid, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/476186428"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/461357050/large.jpeg",
+   "imageCredit": "(c) Karl Tattersall, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/461357050"
   },
   {
    "id": "mel-plant-323279",
@@ -499,10 +499,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Pittosporum_bicolor",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 506,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/417162861/large.jpeg",
-   "imageCredit": "(c) Ian Rainbow, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/417162861"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458209879/large.jpeg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/458209879"
   },
   {
    "id": "mel-plant-133287",
@@ -531,10 +531,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_viminalis",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 493,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/235922842/large.jpg",
-   "imageCredit": "(c) Geekstreet, some rights reserved (CC BY-SA)",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/235922842"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205783480/large.jpeg",
+   "imageCredit": "(c) ronavery, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/205783480"
   },
   {
    "id": "mel-plant-179265",
@@ -547,10 +547,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_regnans",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 492,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31210907/large.jpeg",
-   "imageCredit": "(c) naturewatchwidow, some rights reserved (CC BY), uploaded by naturewatchwidow",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/31210907"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/766413966/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/766413966"
   },
   {
    "id": "mel-plant-323834",
@@ -819,10 +819,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Ligustrum_lucidum",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 315,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/561658777/large.jpg",
-   "imageCredit": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463232129/large.jpg",
+   "imageCredit": "(c) James K. Douch, some rights reserved (CC BY-SA)",
    "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/561658777"
+   "imageSource": "https://www.inaturalist.org/photos/463232129"
   },
   {
    "id": "mel-plant-162754",
@@ -867,10 +867,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Gaudium_myrsinoides",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 301,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/122929909/large.jpeg",
-   "imageCredit": "no rights reserved, uploaded by insiderelic",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/122929909"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632126479/large.jpg",
+   "imageCredit": "(c) grampianshiker, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/632126479"
   },
   {
    "id": "mel-plant-77302",
@@ -883,10 +883,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Grevillea_robusta",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 267,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117495079/large.jpeg",
-   "imageCredit": "(c) stinger, some rights reserved (CC BY), uploaded by stinger",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763045520/large.jpg",
+   "imageCredit": "(c) Claire, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/117495079"
+   "imageSource": "https://www.inaturalist.org/photos/763045520"
   },
   {
    "id": "mel-plant-145380",
@@ -947,10 +947,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Hakea_salicifolia",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 243,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63575210/large.jpeg",
-   "imageCredit": "(c) Ian Webb, some rights reserved (CC BY), uploaded by Ian Webb",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75685965/large.jpeg",
+   "imageCredit": "(c) Russell Best, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/63575210"
+   "imageSource": "https://www.inaturalist.org/photos/75685965"
   },
   {
    "id": "mel-plant-1565678",
@@ -979,10 +979,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Atherosperma",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 239,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/684056219/large.jpg",
-   "imageCredit": "(c) Todd Huang, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/160994904/large.jpg",
+   "imageCredit": "(c) krumpianking, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/684056219"
+   "imageSource": "https://www.inaturalist.org/photos/160994904"
   },
   {
    "id": "mel-plant-208952",
@@ -995,10 +995,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_macrorhyncha",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 238,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/743146176/large.jpg",
-   "imageCredit": "(c) Eamonn Culhane, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/743146176"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256460321/large.jpeg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/256460321"
   },
   {
    "id": "mel-plant-181610",
@@ -1075,10 +1075,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Zieria_arborescens",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 212,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161468387/large.jpeg",
-   "imageCredit": "no rights reserved, uploaded by Ink-Kawinwit Kittipalawattanapol",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/161468387"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/582445089/large.jpg",
+   "imageCredit": "(c) Bob Walker, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/582445089"
   },
   {
    "id": "mel-plant-82881",
@@ -1107,10 +1107,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_ovata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 203,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74932264/large.jpeg",
-   "imageCredit": "(c) Chris Clarke, some rights reserved (CC BY), uploaded by Chris Clarke",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74932263/large.jpeg",
+   "imageCredit": "(c) Chris Clarke, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/74932264"
+   "imageSource": "https://www.inaturalist.org/photos/74932263"
   },
   {
    "id": "mel-plant-76949",
@@ -1155,10 +1155,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_saligna",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 199,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/338743244/large.jpeg",
-   "imageCredit": "no rights reserved, uploaded by insiderelic",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/338743244"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/87188295/large.jpg",
+   "imageCredit": "(c) Geoff Shuetrim, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/87188295"
   },
   {
    "id": "mel-plant-126854",
@@ -1171,10 +1171,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Ficus_macrophylla",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 197,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/289755926/large.jpeg",
-   "imageCredit": "(c) Greg Tasney, some rights reserved (CC BY-SA), uploaded by Greg Tasney",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/289755926"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/89661094/large.jpeg",
+   "imageCredit": "(c) Tony van Kampen, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/89661094"
   },
   {
    "id": "mel-plant-323832",
@@ -1203,10 +1203,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Leptospermum_lanigerum",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 190,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31215526/large.jpg",
-   "imageCredit": "(c) Terra Occ, some rights reserved (CC BY), uploaded by Terra Occ",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/31215526"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341090601/large.jpeg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/341090601"
   },
   {
    "id": "mel-plant-77622",
@@ -1219,10 +1219,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Lagunaria_patersonia",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 176,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277261421/large.jpeg",
-   "imageCredit": "(c) Svend Hansen, some rights reserved (CC BY), uploaded by Svend Hansen",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/96564537/large.jpeg",
+   "imageCredit": "(c) Max Campbell, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/277261421"
+   "imageSource": "https://www.inaturalist.org/photos/96564537"
   },
   {
    "id": "mel-plant-47726",
@@ -1267,10 +1267,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Melaleuca_styphelioides",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 169,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111857914/large.jpeg",
-   "imageCredit": "(c) Thomas Mesaglio, some rights reserved (CC BY), uploaded by Thomas Mesaglio",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601940204/large.jpg",
+   "imageCredit": "(c) Marilyn Connell, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/111857914"
+   "imageSource": "https://www.inaturalist.org/photos/601940204"
   },
   {
    "id": "mel-plant-51454",
@@ -1283,10 +1283,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Passiflora_caerulea",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 163,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59317442/large.jpeg",
-   "imageCredit": "(c) Stephen Thorpe, some rights reserved (CC BY), uploaded by Stephen Thorpe",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/439238630/large.jpeg",
+   "imageCredit": "(c) Bryce Watts-Parker, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/59317442"
+   "imageSource": "https://www.inaturalist.org/photos/439238630"
   },
   {
    "id": "mel-plant-801140",
@@ -1299,10 +1299,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Melaleuca_paludicola",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 163,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472561335/large.jpg",
-   "imageCredit": "(c) Lesley Marrion-Cole, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/768358536/large.jpg",
+   "imageCredit": "(c) Mitch Van Dyke, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/472561335"
+   "imageSource": "https://www.inaturalist.org/photos/768358536"
   },
   {
    "id": "mel-plant-82666",
@@ -1331,10 +1331,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Lomatia_fraseri",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 159,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/237291194/large.jpeg",
-   "imageCredit": "(c) Kate McAlpine, some rights reserved (CC BY), uploaded by Kate McAlpine",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/612383555/large.jpg",
+   "imageCredit": "(c) naturewatchwidow, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/237291194"
+   "imageSource": "https://www.inaturalist.org/photos/612383555"
   },
   {
    "id": "mel-plant-181076",
@@ -1347,10 +1347,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_elata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 154,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/89512933/large.jpeg",
-   "imageCredit": "(c) Stephen Thorpe, some rights reserved (CC BY), uploaded by Stephen Thorpe",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/89512933"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/77929938/large.jpeg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/77929938"
   },
   {
    "id": "mel-plant-165894",
@@ -1379,10 +1379,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Avicennia_marina",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 148,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118081457/large.jpg",
-   "imageCredit": "(c) Dylan Wishart, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/118081457"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105817797/large.jpg",
+   "imageCredit": "(c) Steve Fitzgerald, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/105817797"
   },
   {
    "id": "mel-plant-136231",
@@ -1427,10 +1427,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Homalanthus_populifolius",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 136,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1181234/large.jpg",
-   "imageCredit": "(c) Jon Sullivan, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/425853970/large.jpeg",
+   "imageCredit": "(c) hjcjim, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/1181234"
+   "imageSource": "https://www.inaturalist.org/photos/425853970"
   },
   {
    "id": "mel-plant-410347",
@@ -1507,10 +1507,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Melaleuca_armillaris",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 116,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/15578056/large.jpg",
-   "imageCredit": "(c) Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/15578056"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/579688000/large.jpg",
+   "imageCredit": "(c) Bryce Watts-Parker, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/579688000"
   },
   {
    "id": "mel-plant-341634",
@@ -1523,10 +1523,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Hakea_drupacea",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 114,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/15088584/large.jpg",
-   "imageCredit": "(c) Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/15088584"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/134953621/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/134953621"
   },
   {
    "id": "mel-plant-417763",
@@ -1539,10 +1539,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Corymbia_maculata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 109,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/571381005/large.jpg",
-   "imageCredit": "(c) Josh, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/728846126/large.jpg",
+   "imageCredit": "(c) Bryce Watts-Parker, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/571381005"
+   "imageSource": "https://www.inaturalist.org/photos/728846126"
   },
   {
    "id": "mel-plant-135343",
@@ -1555,10 +1555,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Brachychiton_rupestris",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 107,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/216561159/large.jpg",
-   "imageCredit": "no rights reserved, uploaded by Jean-Paul Boerekamps",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/216561159"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/88164889/large.jpg",
+   "imageCredit": "(c) dhfischer, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/88164889"
   },
   {
    "id": "mel-plant-53720",
@@ -1667,10 +1667,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Jacaranda_mimosifolia",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 96,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102444/large.jpg",
-   "imageCredit": "(c) mauroguanandi, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/329366347/large.jpeg",
+   "imageCredit": "(c) Carlos Torrente, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/102444"
+   "imageSource": "https://www.inaturalist.org/photos/329366347"
   },
   {
    "id": "mel-plant-1341071",
@@ -1699,10 +1699,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Melaleuca_viminalis",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 88,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/96752248/large.jpeg",
-   "imageCredit": "(c) Thomas Mesaglio, some rights reserved (CC BY), uploaded by Thomas Mesaglio",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/748810115/large.jpg",
+   "imageCredit": "(c) Arnim Littek, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/96752248"
+   "imageSource": "https://www.inaturalist.org/photos/748810115"
   },
   {
    "id": "mel-plant-83074",
@@ -1715,10 +1715,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Magnolia_grandiflora",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 84,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/557171383/large.jpg",
-   "imageCredit": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/557171383"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131567109/large.jpeg",
+   "imageCredit": "(c) mfeaver, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/131567109"
   },
   {
    "id": "mel-plant-75252",
@@ -1731,10 +1731,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_podalyriifolia",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 84,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/15530377/large.jpg",
-   "imageCredit": "(c) Shaun Swanepoel, some rights reserved (CC BY), uploaded by Shaun Swanepoel",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/213816144/large.jpg",
+   "imageCredit": "(c) krumpianking, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/15530377"
+   "imageSource": "https://www.inaturalist.org/photos/213816144"
   },
   {
    "id": "mel-plant-898184",
@@ -1763,10 +1763,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_tricarpa",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 81,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/676387325/large.jpg",
-   "imageCredit": "(c) Post Office Hill Reserve, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57018428/large.jpeg",
+   "imageCredit": "(c) Karim Haddad, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/676387325"
+   "imageSource": "https://www.inaturalist.org/photos/57018428"
   },
   {
    "id": "mel-plant-349248",
@@ -1779,10 +1779,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Brachychiton_populneus",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 79,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/541007870/large.jpg",
-   "imageCredit": "(c) plantlookymagee, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/541007870"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601712651/large.jpg",
+   "imageCredit": "(c) Ruth Palsson, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/601712651"
   },
   {
    "id": "mel-plant-77090",
@@ -1795,10 +1795,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_conferruminata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 78,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/302406522/large.jpg",
-   "imageCredit": "(c) Charleen Brunke, some rights reserved (CC BY), uploaded by Charleen Brunke",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/302406522"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187937898/large.jpeg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/187937898"
   },
   {
    "id": "mel-plant-321153",
@@ -1843,10 +1843,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_obliquinervia",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 71,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58801778/large.jpeg",
-   "imageCredit": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/370796548/large.jpg",
+   "imageCredit": "(c) grampianshiker, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/58801778"
+   "imageSource": "https://www.inaturalist.org/photos/370796548"
   },
   {
    "id": "mel-plant-186063",
@@ -1891,10 +1891,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_pravissima",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 67,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/481793378/large.jpg",
-   "imageCredit": "(c) ttsquid, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/719514698/large.jpg",
+   "imageCredit": "(c) Vicki Archer, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/481793378"
+   "imageSource": "https://www.inaturalist.org/photos/719514698"
   },
   {
    "id": "mel-plant-77950",
@@ -2051,10 +2051,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Angophora_costata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 58,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182539383/large.jpg",
-   "imageCredit": "no rights reserved, uploaded by Tess McGrigor",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/182539383"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/391793991/large.jpeg",
+   "imageCredit": "(c) ian_mcallan, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/391793991"
   },
   {
    "id": "mel-plant-82689",
@@ -2099,10 +2099,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Casuarina_cunninghamiana",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 56,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107291668/large.jpeg",
-   "imageCredit": "(c) Jay Horn, some rights reserved (CC BY), uploaded by Jay Horn",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152349175/large.jpeg",
+   "imageCredit": "(c) Tony van Kampen, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/107291668"
+   "imageSource": "https://www.inaturalist.org/photos/152349175"
   },
   {
    "id": "mel-plant-64294",
@@ -2115,10 +2115,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_pulverulenta",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 54,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194139847/large.jpeg",
-   "imageCredit": "no rights reserved, uploaded by Alfredo F. Fuentes Claros",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45682753/large.jpeg",
+   "imageCredit": "no rights reserved",
    "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/194139847"
+   "imageSource": "https://www.inaturalist.org/photos/45682753"
   },
   {
    "id": "mel-plant-64519",
@@ -2131,10 +2131,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Banksia_serrata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 53,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/244341884/large.jpg",
-   "imageCredit": "(c) T. Hammer, some rights reserved (CC BY), uploaded by T. Hammer",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/244061068/large.jpg",
+   "imageCredit": "(c) T. Hammer, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/244341884"
+   "imageSource": "https://www.inaturalist.org/photos/244061068"
   },
   {
    "id": "mel-plant-334772",
@@ -2163,10 +2163,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Angophora_hispida",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 52,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/88185105/large.jpeg",
-   "imageCredit": "(c) Thomas Mesaglio, some rights reserved (CC BY), uploaded by Thomas Mesaglio",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255487801/large.jpg",
+   "imageCredit": "(c) Proteros, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/88185105"
+   "imageSource": "https://www.inaturalist.org/photos/255487801"
   },
   {
    "id": "mel-plant-64350",
@@ -2179,10 +2179,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Ginkgo_biloba",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 51,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/69936348/large.jpg",
-   "imageCredit": "(c) Marco Mussita, some rights reserved (CC BY), uploaded by Marco Mussita",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/69936348"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161263816/large.jpeg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/161263816"
   },
   {
    "id": "mel-plant-181682",
@@ -2243,10 +2243,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Nerium",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 49,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113095212/large.jpeg",
-   "imageCredit": "(c) Santiago Martín-Bravo, some rights reserved (CC BY), uploaded by Santiago Martín-Bravo",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/113095212"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469167608/large.jpg",
+   "imageCredit": "(c) James K. Douch, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/469167608"
   },
   {
    "id": "mel-plant-1073279",
@@ -2291,10 +2291,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_globulus",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 48,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/138155692/large.jpg",
-   "imageCredit": "(c) Forest and Kim Starr, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/326853741/large.jpeg",
+   "imageCredit": "(c) Michael A. Alcorn, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/138155692"
+   "imageSource": "https://www.inaturalist.org/photos/326853741"
   },
   {
    "id": "mel-plant-126549",
@@ -2323,10 +2323,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Pittosporum_tenuifolium",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 46,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/69088302/large.jpg",
-   "imageCredit": "(c) David Orlovich, some rights reserved (CC BY), uploaded by David Orlovich",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/427411592/large.jpeg",
+   "imageCredit": "(c) Michael Berardozzi, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/69088302"
+   "imageSource": "https://www.inaturalist.org/photos/427411592"
   },
   {
    "id": "mel-plant-61432",
@@ -2339,10 +2339,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Prunus_laurocerasus",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 45,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/245543864/large.jpg",
-   "imageCredit": "(c) Plant Image Library, some rights reserved (CC BY-SA)",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/245543864"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/282029530/large.jpeg",
+   "imageCredit": "(c) Yvonne Engmann, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/282029530"
   },
   {
    "id": "mel-plant-79462",
@@ -2387,10 +2387,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_preissiana",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 44,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13120519/large.jpg",
-   "imageCredit": "(c) Salicyna, some rights reserved (CC BY-SA)",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/13120519"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/223446588/large.jpg",
+   "imageCredit": "(c) Jesse de Vries, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/223446588"
   },
   {
    "id": "mel-plant-69820",
@@ -2451,10 +2451,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Pittosporum_crassifolium",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 41,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/35215548/large.jpeg",
-   "imageCredit": "no rights reserved, uploaded by Jenny Christianson",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/35215548"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435161274/large.jpeg",
+   "imageCredit": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/435161274"
   },
   {
    "id": "mel-plant-56133",
@@ -2531,10 +2531,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Acacia_cognata",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 39,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75707321/large.jpeg",
-   "imageCredit": "(c) Russell Best, some rights reserved (CC BY), uploaded by Russell Best",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/75707321"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/236402550/large.jpeg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/236402550"
   },
   {
    "id": "mel-plant-67717",
@@ -2579,10 +2579,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_cinerea",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 38,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25122881/large.jpeg",
-   "imageCredit": "(c) Dilrukshan Priyantha Wijesinghe, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/335063789/large.jpeg",
+   "imageCredit": "(c) Thomas Mesaglio, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/25122881"
+   "imageSource": "https://www.inaturalist.org/photos/335063789"
   },
   {
    "id": "mel-plant-321145",
@@ -2595,10 +2595,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Melaleuca_hypericifolia",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 38,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29378282/large.jpeg",
-   "imageCredit": "(c) Diana Studer, some rights reserved (CC BY), uploaded by Diana Studer",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/777991715/large.jpg",
+   "imageCredit": "(c) nbasargin, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/29378282"
+   "imageSource": "https://www.inaturalist.org/photos/777991715"
   },
   {
    "id": "mel-plant-353883",
@@ -2611,10 +2611,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eucalyptus_baxteri",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 35,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/121773009/large.jpeg",
-   "imageCredit": "no rights reserved, uploaded by insiderelic",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255368991/large.jpeg",
+   "imageCredit": "no rights reserved",
    "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/121773009"
+   "imageSource": "https://www.inaturalist.org/photos/255368991"
   },
   {
    "id": "mel-plant-338330",
@@ -2707,10 +2707,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Robinia_pseudoacacia",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 31,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/81643222/large.jpg",
-   "imageCredit": "(c) Nick Kleinschmidt, some rights reserved (CC BY), uploaded by Nick Kleinschmidt",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/81643222"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/438911303/large.jpeg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/438911303"
   },
   {
    "id": "mel-plant-165216",

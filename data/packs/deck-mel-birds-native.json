@@ -51,10 +51,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Tawny_frogmouth",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 10151,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102140797/large.jpg",
-   "imageCredit": "(c) graeme lunt, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/102140797"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344713682/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/344713682"
   },
   {
    "id": "mel-bird-7176",
@@ -67,10 +67,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Australian_wood_duck",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 8782,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50130683/large.jpg",
-   "imageCredit": "(c) Roger Culos, some rights reserved (CC BY-SA)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53239779/large.jpeg",
+   "imageCredit": "(c) Graham Winterflood, some rights reserved (CC BY-SA)",
    "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/50130683"
+   "imageSource": "https://www.inaturalist.org/photos/53239779"
   },
   {
    "id": "mel-bird-12231",
@@ -131,10 +131,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Superb_fairywren",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 6865,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/311239611/large.gif",
-   "imageCredit": "(c) Thomas Jaeger, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/249740626/large.jpeg",
+   "imageCredit": "(c) Nathan Ruser, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/311239611"
+   "imageSource": "https://www.inaturalist.org/photos/249740626"
   },
   {
    "id": "mel-bird-8583",
@@ -195,10 +195,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eurasian_coot",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 5798,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50152632/large.jpg",
-   "imageCredit": "(c) Roger Culos, some rights reserved (CC BY-SA)",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/50152632"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30621209/large.jpg",
+   "imageCredit": "(c) Terra Occ, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/30621209"
   },
   {
    "id": "mel-bird-12622",
@@ -211,10 +211,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Red_wattlebird",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 5660,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/371540032/large.jpg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/371540032"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765759269/large.jpg",
+   "imageCredit": "(c) wil, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/765759269"
   },
   {
    "id": "mel-bird-370351",
@@ -227,10 +227,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Little_pied_cormorant",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 5612,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/373903365/large.jpeg",
-   "imageCredit": "(c) William Harland, some rights reserved (CC BY), uploaded by William Harland",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/288148976/large.jpg",
+   "imageCredit": "(c) Thomas Jaeger, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/373903365"
+   "imageSource": "https://www.inaturalist.org/photos/288148976"
   },
   {
    "id": "mel-bird-418530",
@@ -387,10 +387,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_gull",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 4085,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50133568/large.jpeg",
-   "imageCredit": "(c) DiverDave, some rights reserved (CC BY-SA)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99958439/large.jpeg",
+   "imageCredit": "(c) tobyyy, some rights reserved (CC BY-SA)",
    "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/50133568"
+   "imageSource": "https://www.inaturalist.org/photos/99958439"
   },
   {
    "id": "mel-bird-6914",
@@ -403,10 +403,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Black_swan",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 4035,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29247529/large.jpeg",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30638889/large.jpg",
    "imageCredit": "(c) Terra Occ, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/29247529"
+   "imageSource": "https://www.inaturalist.org/photos/30638889"
   },
   {
    "id": "mel-bird-19196",
@@ -467,10 +467,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Grey_fantail",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 3421,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/261173278/large.gif",
-   "imageCredit": "(c) Thomas Jaeger, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/430574481/large.jpeg",
+   "imageCredit": "(c) Elspeth Swan, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/261173278"
+   "imageSource": "https://www.inaturalist.org/photos/430574481"
   },
   {
    "id": "mel-bird-3740",
@@ -531,10 +531,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Brown_thornbill",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 2901,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286051160/large.jpg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/286051160"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/727346247/large.jpg",
+   "imageCredit": "(c) rBirdy, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/727346247"
   },
   {
    "id": "mel-bird-8143",
@@ -563,10 +563,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/White-browed_scrubwren",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 2590,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642288437/large.jpg",
-   "imageCredit": "(c) Sid Miller, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/642288437"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/697321043/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/697321043"
   },
   {
    "id": "mel-bird-4273",
@@ -771,10 +771,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Australasian_darter",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1896,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/35104752/large.jpg",
-   "imageCredit": "(c) Terra Occ, some rights reserved (CC BY), uploaded by Terra Occ",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/35104752"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346126338/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/346126338"
   },
   {
    "id": "mel-bird-506043",
@@ -835,10 +835,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Little_wattlebird",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1778,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/368457164/large.jpg",
-   "imageCredit": "(c) Donald Davesne, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/368457164"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/471936421/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/471936421"
   },
   {
    "id": "mel-bird-4326",
@@ -883,10 +883,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Great_egret",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1508,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359167878/large.jpg",
-   "imageCredit": "(c) Mike Baird, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758281294/large.jpg",
+   "imageCredit": "(c) Roan, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/359167878"
+   "imageSource": "https://www.inaturalist.org/photos/758281294"
   },
   {
    "id": "mel-bird-508976",
@@ -915,10 +915,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Superb_lyrebird",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1372,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/453861820/large.jpeg",
-   "imageCredit": "(c) Zara, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/677449920/large.jpg",
+   "imageCredit": "(c) J Do, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/453861820"
+   "imageSource": "https://www.inaturalist.org/photos/677449920"
   },
   {
    "id": "mel-bird-14069",
@@ -963,10 +963,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Black-faced_cuckooshrike",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1234,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/451037929/large.jpeg",
-   "imageCredit": "(c) bemma, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/451037929"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/334087524/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/334087524"
   },
   {
    "id": "mel-bird-4832",
@@ -995,10 +995,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Nankeen_night_heron",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1163,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/369572945/large.jpg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/369572945"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59605190/large.jpeg",
+   "imageCredit": "(c) Greg Tasney, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/59605190"
   },
   {
    "id": "mel-bird-202505",
@@ -1091,10 +1091,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Blue-billed_duck",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1074,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347095734/large.jpg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/347095734"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/156856612/large.jpeg",
+   "imageCredit": "(c) Greg Tasney, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/156856612"
   },
   {
    "id": "mel-bird-144540",
@@ -1107,10 +1107,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Greater_crested_tern",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 1020,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234363034/large.jpeg",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460115258/large.jpg",
    "imageCredit": "no rights reserved",
    "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/234363034"
+   "imageSource": "https://www.inaturalist.org/photos/460115258"
   },
   {
    "id": "mel-bird-5276",
@@ -1171,10 +1171,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Powerful_owl",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 823,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155329957/large.jpeg",
-   "imageCredit": "(c) Ian Rainbow, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/155329957"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62264824/large.jpg",
+   "imageCredit": "(c) Greg Tasney, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/62264824"
   },
   {
    "id": "mel-bird-508969",
@@ -1219,10 +1219,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/White-winged_chough",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 694,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21036/large.jpg",
-   "imageCredit": "(c) Lip Kee Yap, some rights reserved (CC BY-SA)",
-   "imageLicense": "CC BY-SA",
-   "imageSource": "https://www.inaturalist.org/photos/21036"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/282269529/large.jpeg",
+   "imageCredit": "(c) Elspeth Swan, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/282269529"
   },
   {
    "id": "mel-bird-5080",
@@ -1283,10 +1283,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/White-eared_honeyeater",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 661,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472204709/large.jpg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/472204709"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347162479/large.jpeg",
+   "imageCredit": "(c) Eric Knight, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/347162479"
   },
   {
    "id": "mel-bird-5268",
@@ -1363,10 +1363,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Australian_reed_warbler",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 609,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/329391357/large.jpg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/329391357"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/481730760/large.jpg",
+   "imageCredit": "(c) Lachlan Copeland, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/481730760"
   },
   {
    "id": "mel-bird-4304",
@@ -1427,10 +1427,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Pacific_gull",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 550,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152379349/large.jpg",
-   "imageCredit": "(c) Andrew Allen, some rights reserved (CC BY), uploaded by Andrew Allen",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628989503/large.jpg",
+   "imageCredit": "(c) Donald Davesne, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/152379349"
+   "imageSource": "https://www.inaturalist.org/photos/628989503"
   },
   {
    "id": "mel-bird-7794",
@@ -1443,10 +1443,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/White-throated_treecreeper",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 550,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/358126180/large.jpeg",
-   "imageCredit": "(c) graeme lunt, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/358126180"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/180069661/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/180069661"
   },
   {
    "id": "mel-bird-14168",
@@ -1571,10 +1571,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Striated_pardalote",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 465,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/373768303/large.jpg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/373768303"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/142511241/large.jpeg",
+   "imageCredit": "(c) Graham Winterflood, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/142511241"
   },
   {
    "id": "mel-bird-13469",
@@ -1587,10 +1587,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Yellow-rumped_thornbill",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 463,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/241909284/large.jpeg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/241909284"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/34786711/large.jpg",
+   "imageCredit": "(c) Terra Occ, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/34786711"
   },
   {
    "id": "mel-bird-12651",
@@ -1603,10 +1603,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/White-fronted_chat",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 462,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/464078053/large.jpeg",
-   "imageCredit": "(c) Zara, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/505520455/large.jpg",
+   "imageCredit": "(c) pimelea, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/464078053"
+   "imageSource": "https://www.inaturalist.org/photos/505520455"
   },
   {
    "id": "mel-bird-979816",
@@ -1715,10 +1715,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Satin_bowerbird",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 376,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/392295631/large.jpg",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/73320232/large.jpeg",
    "imageCredit": "no rights reserved",
    "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/392295631"
+   "imageSource": "https://www.inaturalist.org/photos/73320232"
   },
   {
    "id": "mel-bird-438022",
@@ -1875,10 +1875,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Singing_honeyeater",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 293,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/451784589/large.jpeg",
-   "imageCredit": "(c) bemma, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/583428807/large.jpg",
+   "imageCredit": "(c) graeme lunt, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/451784589"
+   "imageSource": "https://www.inaturalist.org/photos/583428807"
   },
   {
    "id": "mel-bird-1585373",
@@ -1923,10 +1923,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Whiskered_tern",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 273,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28965901/large.jpg",
-   "imageCredit": "(c) Lek Khauv, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/28965901"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/481958293/large.jpg",
+   "imageCredit": "(c) Lachlan Copeland, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/481958293"
   },
   {
    "id": "mel-bird-5150",
@@ -1939,10 +1939,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Little_eagle",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 268,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/407171328/large.jpeg",
-   "imageCredit": "(c) c_knut_lord, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/407171328"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/641791194/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/641791194"
   },
   {
    "id": "mel-bird-4663",
@@ -1971,10 +1971,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Lewin%27s_honeyeater",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 245,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/395162339/large.jpg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/395162339"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352181094/large.jpg",
+   "imageCredit": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/352181094"
   },
   {
    "id": "mel-bird-4882",
@@ -1987,10 +1987,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Red-necked_avocet",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 241,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/451783137/large.jpeg",
-   "imageCredit": "(c) bemma, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/451783137"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/473270798/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/473270798"
   },
   {
    "id": "mel-bird-4647",
@@ -2179,10 +2179,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Curlew_sandpiper",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 189,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/468995711/large.jpeg",
-   "imageCredit": "(c) graeme lunt, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/760305553/large.jpg",
+   "imageCredit": "(c) Alan Bell, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/468995711"
+   "imageSource": "https://www.inaturalist.org/photos/760305553"
   },
   {
    "id": "mel-bird-14167",
@@ -2323,10 +2323,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Swift_parrot",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 141,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/683300672/large.jpg",
-   "imageCredit": "(c) Patrick Connolly, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/591721045/large.jpg",
+   "imageCredit": "(c) Thomas & Olivia Williams, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/683300672"
+   "imageSource": "https://www.inaturalist.org/photos/591721045"
   },
   {
    "id": "mel-bird-13527",
@@ -2451,10 +2451,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Black-tailed_nativehen",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 123,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74917272/large.jpeg",
-   "imageCredit": "(c) Chris Clarke, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119287206/large.jpg",
+   "imageCredit": "(c) Kym Nicolson, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/74917272"
+   "imageSource": "https://www.inaturalist.org/photos/119287206"
   },
   {
    "id": "mel-bird-103941",
@@ -2467,10 +2467,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/White-winged_triller",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 119,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/329614989/large.jpeg",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/329614995/large.jpeg",
    "imageCredit": "no rights reserved",
    "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/329614989"
+   "imageSource": "https://www.inaturalist.org/photos/329614995"
   },
   {
    "id": "mel-bird-4847",
@@ -2483,10 +2483,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Sooty_oystercatcher",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 115,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248673316/large.jpeg",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248674626/large.jpeg",
    "imageCredit": "no rights reserved",
    "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/248673316"
+   "imageSource": "https://www.inaturalist.org/photos/248674626"
   },
   {
    "id": "mel-bird-19115",
@@ -2627,10 +2627,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/White-bellied_sea_eagle",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 96,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/451002048/large.jpeg",
-   "imageCredit": "no rights reserved",
-   "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/451002048"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/369888145/large.jpeg",
+   "imageCredit": "(c) ian_mcallan, some rights reserved (CC BY)",
+   "imageLicense": "CC BY",
+   "imageSource": "https://www.inaturalist.org/photos/369888145"
   },
   {
    "id": "mel-bird-508920",
@@ -2659,10 +2659,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Brown-headed_honeyeater",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 93,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164910258/large.jpeg",
-   "imageCredit": "(c) Peter Crowcroft, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175496328/large.jpg",
+   "imageCredit": "(c) Kym Nicolson, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/164910258"
+   "imageSource": "https://www.inaturalist.org/photos/175496328"
   },
   {
    "id": "mel-bird-19361",
@@ -2675,10 +2675,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Australian_owlet-nightjar",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 88,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/232525384/large.png",
-   "imageCredit": "(c) graeme lunt, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/232525384"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/575898781/large.jpg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/575898781"
   },
   {
    "id": "mel-bird-1435879",
@@ -2723,10 +2723,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Red-browed_treecreeper",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 82,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/538385881/large.jpg",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/585138246/large.jpg",
    "imageCredit": "no rights reserved",
    "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/538385881"
+   "imageSource": "https://www.inaturalist.org/photos/585138246"
   },
   {
    "id": "mel-bird-370399",
@@ -2739,10 +2739,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_barn_owl",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 82,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/327789948/large.jpeg",
-   "imageCredit": "(c) porkytama, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/162975525/large.jpg",
+   "imageCredit": "(c) Rolf Lawrenz, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/327789948"
+   "imageSource": "https://www.inaturalist.org/photos/162975525"
   },
   {
    "id": "mel-bird-3951",
@@ -2835,10 +2835,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Buff-rumped_thornbill",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 69,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56507224/large.jpg",
-   "imageCredit": "(c) Peter Crowcroft, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/56507224"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/127957793/large.jpg",
+   "imageCredit": "(c) Third Silence, some rights reserved (CC BY-SA)",
+   "imageLicense": "CC BY-SA",
+   "imageSource": "https://www.inaturalist.org/photos/127957793"
   },
   {
    "id": "mel-bird-144646",
@@ -2851,10 +2851,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Azure_kingfisher",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 69,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/638483326/large.jpg",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250069438/large.jpg",
    "imageCredit": "no rights reserved",
    "imageLicense": "CC0",
-   "imageSource": "https://www.inaturalist.org/photos/638483326"
+   "imageSource": "https://www.inaturalist.org/photos/250069438"
   },
   {
    "id": "mel-bird-3336",
@@ -2883,10 +2883,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Olive_whistler",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 65,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475243955/large.jpeg",
-   "imageCredit": "(c) Zara, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/944716/large.JPG",
+   "imageCredit": "(c) Nathan Ruser, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/475243955"
+   "imageSource": "https://www.inaturalist.org/photos/944716"
   },
   {
    "id": "mel-bird-4916",
@@ -3091,10 +3091,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Lewin%27s_rail",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 38,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48751144/large.jpg",
-   "imageCredit": "(c) Andrew Allen, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/576250054/large.jpg",
+   "imageCredit": "(c) Mark Clarke, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/48751144"
+   "imageSource": "https://www.inaturalist.org/photos/576250054"
   },
   {
    "id": "mel-bird-5175",
@@ -3107,10 +3107,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Spotted_harrier",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 37,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/407151578/large.jpeg",
-   "imageCredit": "(c) c_knut_lord, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75331698/large.jpg",
+   "imageCredit": "(c) Kiri Bee, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/407151578"
+   "imageSource": "https://www.inaturalist.org/photos/75331698"
   },
   {
    "id": "mel-bird-1583020",
@@ -3187,10 +3187,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Red-backed_kingfisher",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 32,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608537004/large.jpg",
-   "imageCredit": "(c) Zara, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30910130/large.jpg",
+   "imageCredit": "(c) Aalbert Rebergen, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/608537004"
+   "imageSource": "https://www.inaturalist.org/photos/30910130"
   },
   {
    "id": "mel-bird-1505779",

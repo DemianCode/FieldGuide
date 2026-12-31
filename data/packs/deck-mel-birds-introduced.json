@@ -99,10 +99,10 @@
    "sourceUrl": "https://www.inaturalist.org/taxa/14850",
    "textCredit": "",
    "obs": 1453,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/365984069/large.jpg",
-   "imageCredit": "(c) Shiva Shenoy, some rights reserved (CC BY), uploaded by Shiva Shenoy",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/500913328/large.jpeg",
+   "imageCredit": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/365984069"
+   "imageSource": "https://www.inaturalist.org/photos/500913328"
   },
   {
    "id": "mel-bird-6930",
@@ -131,10 +131,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/European_goldfinch",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 435,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/440728588/large.jpeg",
-   "imageCredit": "(c) Wendy F, some rights reserved (CC BY)",
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178913176/large.jpeg",
+   "imageCredit": "(c) Susan Marley, some rights reserved (CC BY)",
    "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/440728588"
+   "imageSource": "https://www.inaturalist.org/photos/178913176"
   },
   {
    "id": "mel-bird-7120",
@@ -227,10 +227,10 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/Song_thrush",
    "textCredit": "Text: Wikipedia, CC BY-SA 4.0",
    "obs": 52,
-   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61267400/large.jpg",
-   "imageCredit": "(c) Sid Mosdell, some rights reserved (CC BY)",
-   "imageLicense": "CC BY",
-   "imageSource": "https://www.inaturalist.org/photos/61267400"
+   "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/498749981/large.jpeg",
+   "imageCredit": "no rights reserved",
+   "imageLicense": "CC0",
+   "imageSource": "https://www.inaturalist.org/photos/498749981"
   },
   {
    "id": "mel-bird-1428",
