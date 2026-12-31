@@ -34,6 +34,8 @@ python3 tools/build_everyday.py  # everyday decks, from tools/data/everyday/*.cs
 python3 tools/build_index.py    # writes data/packs/index.json
 ```
 
+Photos are picked automatically, and the first open-licence photo of a bird is sometimes a nest or a chick. `tools/data/photo-overrides.csv` lists hand-picked photos that take priority, so a rebuild keeps them.
+
 To cover another area, change `CBD`, `RADIUS_KM` and `AUSTRALIA_PLACE` (the iNaturalist place used for native/introduced flags) at the top of `tools/build_nature.py`, and the deck ids and titles further down.
 
 Plus a sample custom import deck in [`data/sample-deck-butterflies.json`](./data/sample-deck-butterflies.json).
